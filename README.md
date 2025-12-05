@@ -16,7 +16,7 @@
 
 | **Dashboard** | **Invoicing** |
 |:---:|:---:|
-| *[Upload a screenshot of your Dashboard here]* | *[Upload a screenshot of Invoice Entry here]* |
+|https://github.com/anmol2point0/P.M.S/issues/1#issue-3697962507)|
 | **Real-time KPI & Charts** | **Fast, Keyboard-driven Entry** |
 
 ---
@@ -55,4 +55,5 @@
 Built with **Python** & **PyQt5**. Uses **SQLite** for zero-config database management and **ReportLab** for enterprise-grade PDF generation.
 
 ---
+
 *© 2025 PMS Enterprise. All Rights Reserved.*
